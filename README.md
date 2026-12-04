@@ -1,0 +1,1 @@
+# HWA-World-Map-Scanner-tampermonkey-discord-webhook
